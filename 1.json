@@ -144,7 +144,7 @@
     {
       "title": "tvQuickActions",
       "description": "tvQuickActions — программа для перенастройки кнопок, разработанная специально для телевизионных устройств. Поддерживает Android TV, Google TV и AOSP на большинстве устройств. Одна из основных уникальных функций позволяет назначить до 5 действий на кнопку вашего пульта и добавить множество полезных функций на ваше устройство.",
-      "url": "https://www.dropbox.com/scl/fi/5cll92x846h5scwtdeezv/tvQuickActions-PRO-v3.7.0-ogo2012.apk?rlkey=ddg148c8dj3y3pq97n3a30yec&dl=1",
+      "url": "https://www.dropbox.com/scl/fi/4ktxuvxrrfbyss5i6z8zn/tvQuickActions-Pro-v3.7.0-Full.apk?rlkey=o0ucyy8dj9qb4w9m75ezi8wvt&dl=1",
       "mirror": "tvQuickActions",
       "app_review": "https://www.youtube.com/watch?v=_Eb_X4dmGkk",
       "ver": "3.7.0",
@@ -220,9 +220,9 @@
     {
       "title": "IPTV-Pro",
       "description": "Классический \"синий\" IPTV-плеер, простой и доступный в использовании. Вам нужен ваш плейлист. Модификация.",
-      "url": "https://www.dropbox.com/scl/fi/eupjk01weorzsn74r865g/IPTV-Pro-10.0.1-mod.apk?rlkey=qyrnklxig5avifsyigmvratk0&dl=1",
+      "url": "https://www.dropbox.com/scl/fi/op0tre8l5d4rawxxadf03/IPTV-Pro-10.0.4-mod.apk?rlkey=g4zsswal3la23mogvs9y3purm&dl=1",
       "mirror": "iptvpro",
-      "ver": "10.0.1",
+      "ver": "10.0.4",
       "category": "IPTV"
     },
     {
@@ -557,9 +557,9 @@
     {
       "title": "TorrServer",
       "description": "Сервер, обеспечивающий работу приложения TorrServ (client) для просмотра телевидения, фильмов и сериалов с торрентов без скачивания, посредством приложений NUM, Lampa, LazyMediaDeluxe и других.",
-      "url": "https://www.dropbox.com/scl/fi/n5703hrx8cvaoh5r5255j/TorrServer-android-142.4-arm7.apk?rlkey=1we9uaag7v3mzfsuumumj08xn&dl=1",
+      "url": "https://www.dropbox.com/scl/fi/5a5qbed19a8px6cywwd1z/TorrServer-android-arm7_MatriX.151.apk?rlkey=06mi2m34z7qkeuubrlcqpzus2&st=s8cpbvei&dl=1",
       "mirror": "torrserver",
-      "ver": "142.4",
+      "ver": "151",
       "category": "Стриминг"
     },
     {
@@ -807,10 +807,10 @@
     {
       "title": "LeanKey Keyboard",
       "description": "Многоязычная клавиатура для Android TV.\nМногие ATV и AOSP приставки не имеют хорошей клавиатуры. Это приложение предназначено для решения этой проблемы.\nХарактеристики:\n- Простая поддержка пульта дистанционного управления\n- Раскладки почти для каждого языка\n- Поддержка дополнительных сочетаний клавиш (напр. Меню), циклическая навигация и др.",
-      "url": "https://www.dropbox.com/scl/fi/tsdzsqwcqd9bdziqio3ju/LeanKey-Keyboard-6.1.35.apk?rlkey=t0r0g4841z1fsno6n5a8p0fy4&dl=1",
+      "url": "https://www.dropbox.com/scl/fi/9s3ias9aztzzl225liawg/LeanKeyboard-v6.1.36.apk?rlkey=634c0ddedm96cwua8bljnx7hl&dl=1",
       "mirror": "keyboard",
       "category": "Инструменты",
-      "ver": "6.1.35"
+      "ver": "6.1.36"
     },
     {
       "title": "Vstro player",
@@ -1610,6 +1610,14 @@
       "mirror": "nexfy",
       "category": "Лаунчеры",
       "ver": "1.2.4"
+    },
+    {
+      "title": "OpenShelf",
+      "description": "Проект Android TV.\n\nОн объединяет открытые телевизионные приложения с GitHub непосредственно в одном магазине приложений.\n\nВключает около 3000 приложений для Android TV, разделенных на 18 категорий. Поиск, загрузка и установка осуществляются непосредственно с помощью пульта дистанционного управления телевизора.",
+      "url": "https://www.dropbox.com/scl/fi/59x6t8d1rsqikyghm0u6h/OpenShelf-0.10.0.apk?rlkey=0au18uzt2wm9ba59glsmivkf0&dl=1",
+      "mirror": "openshelf",
+      "category": "Маркеты",
+      "ver": "0"
     }
   ]
 }
