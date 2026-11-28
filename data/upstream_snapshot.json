@@ -969,10 +969,10 @@
     {
       "title": "Aerial Views",
       "description": "Aerial Views е видео скрийнсейвър, който предоставя красиви 4K HDR видеоклипове за Android TV и FireTV телевизори и боксове.\n\nСъщо така си струва да се отбележи, че поточно предаваните видеоклипове използват много интернет лента. Те могат да се изтеглят и възпроизвеждат локално, ако желаете.",
-      "url": "https://www.dropbox.com/scl/fi/zb9fzyeeswgezb5fn8mik/Aerial-Views-1.8.4.apk?rlkey=niux6yv9tlmui29gw369z3f0a&dl=1",
+      "url": "https://www.dropbox.com/scl/fi/094p10d4wta90ir9634p7/apk_48f1fc323d654489a4f4ea56ac510158_Aerial-Views-Screensaver-1.8.6-Official.apk?rlkey=0lyzmvmd2iitrof2e18wffs5h&dl=1",
       "mirror": "aerialview",
       "category": "Скрийнсейвъри",
-      "ver": "1.8.4"
+      "ver": "1.8.6"
     },
     {
       "title": "OnStream",
@@ -1105,10 +1105,10 @@
     {
       "title": "Projectivy Launcher",
       "description": "Projectivy Launcher е алтернативен стартер за Android TV, пригоден за нуждите на вашите телевизори и проектори: плавен, чист, адаптивен и в комплект с уникални функции. Това са Projectivy Tools на стероиди!\n\nХарактеристики:\n✔️ Без реклами\n✔️ Преки пътища за промяна на входния източник (HDMI 1/2/3, AV) и изскачащо екранно меню",
-      "url": "https://www.dropbox.com/scl/fi/ya9lo8q3t0jgulzlvcj54/Projectivy-Launcher-Premium-4.73-fidyBG.apk?rlkey=9wn86fq5g10wcv5awxejbhs6l&dl=1",
+      "url": "http://dl.dropbox.com/scl/fi/yc7kneamguoaah2ycwekk/Projectivy-Plus-Launcher-Premium-4.74-fidyBG.apk?rlkey=rnlqw5fft921bwrsj2qi3k1ja&st=e5fs26zj&dl=1",
       "mirror": "projectivy",
       "category": "Ланчъри",
-      "ver": "4.73"
+      "ver": "4.74"
     },
     {
       "title": "ATV Launcher",
@@ -1510,10 +1510,10 @@
     {
       "title": "Wholphin",
       "description": "Wholphin е клиент с отворен код за Android TV за Jellyfin. Целта му е да предостави различен потребителски интерфейс на приложението, вдъхновен от Plex, за потребители, които се интересуват от мигриране към Jellyfin. Това не е fork (разклонение) на официалния клиент. Потребителският интерфейс и контролите на Wholphin са написани изцяло от нулата. Wholphin поддържа възпроизвеждане на медийни файлове с помощта на ExoPlayer или MPV.",
-      "url": "https://www.dropbox.com/scl/fi/4797tdhrl90kyyr1cq1z8/Wholphin-default-release-1.0.1-0-g99fab9a3-52-armeabi-v7a.apk?rlkey=9sstrfpd3nfben65ivv2roggy&dl=1",
+      "url": "https://www.dropbox.com/scl/fi/gn8f9qkp39edvutzc8xn7/apk_431b623da35043759add610d5c6cacfb_Wholphin-1.1.2-MOD-fidyBG.apk?rlkey=23mcli9l4ehoc3dg6683j8v3x&dl=1",
       "mirror": "wholphin",
       "category": "Plex&Jellyfin",
-      "ver": "1.0.1"
+      "ver": "1.1.2"
     },
     {
       "title": "Moonfin",
@@ -1626,6 +1626,14 @@
       "mirror": "solatv",
       "category": "Ланчъри",
       "ver": "1.13"
+    },
+    {
+      "title": "ATV Search/Поиск",
+      "description": "Гласово търсене за Android TV: намирайте филми във всичките си инсталирани приложения – като SmartTube, Lampa, Zona, Kinopoisk, KinoTrend и други – само с едно натискане на бутона с микрофон на дистанционното управление. Функцията служи като заместител на стандартния Google Assistant.",
+      "url": "https://www.dropbox.com/scl/fi/8walk45c2yfy0bzyliuqu/ATV_-_v6.7.apk?rlkey=q8nd6l2lhmt1r3ujzy8yhtedt&dl=1",
+      "mirror": "atvsearch",
+      "category": "Инструменти",
+      "ver": "6.7"
     }
   ]
 }
