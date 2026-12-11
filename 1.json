@@ -775,10 +775,10 @@
     {
       "title": "Nova Player",
       "description": "Nova Video Player — универсальный видеоплеер с открытым кодом для медиаприставок на Android TV. Среди преимуществ — плеер может работать с технологиями SMB и DLNA.\n\nЕсть отдельный пользовательский интерфейс \"leanback\" для медиаприставок, режим усиления звука для контроля громкости и динамический ночной режим.\n\nNova Player воспроизводит AC3/DTS (HDMI или S/PDIF) на всех устройствах Android TV и NVidia Shield с архитектурой Rockchip и AmLogic.",
-      "url": "https://www.dropbox.com/scl/fi/7h61cgkef8xz21c289lp6/NovaVideoPlayer-6.6.4.apk?rlkey=25apxtb95fjqitkhuukxjhubm&dl=1",
+      "url": "https://www.dropbox.com/scl/fi/wafedo4lolc5flqsqz2il/Nova-6.6.12.apk?rlkey=lrgfoe8mb3w1ucvw89d8111t1&dl=1",
       "mirror": "novavideoplayer",
       "category": "Видеоплееры",
-      "ver": "6.6.4"
+      "ver": "6.6.12"
     },
     {
       "title": "Kodi BG Edition",
